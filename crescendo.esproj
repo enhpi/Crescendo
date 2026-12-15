@@ -9,6 +9,10 @@
     <BuildOutputFolder>$(MSBuildProjectDirectory)\dist</BuildOutputFolder>
   </PropertyGroup>
   <ItemGroup>
-    <None Include="crescendo\.github\workflows\deploy.yml" />
+    <None Remove="crescendo\**" />
+    <TypeScriptConfiguration Remove="crescendo\**" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include=".github\workflows\deploy.yml" />
   </ItemGroup>
 </Project>
