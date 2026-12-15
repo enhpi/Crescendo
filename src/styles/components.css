@@ -840,6 +840,7 @@ main div:has(> input) {
     max-width: 100%;
 }
 
+main .related-card,
 .related-card {
     appearance: none;
     text-align: center;
@@ -853,8 +854,9 @@ main div:has(> input) {
     align-items: center;
     justify-content: center;
     gap: 6px;
-    min-width: 0;
-    max-width: 100%;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
     overflow: hidden;
     box-sizing: border-box;
     transition: background-color 0.15s ease, color 0.15s ease;
