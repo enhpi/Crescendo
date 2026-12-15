@@ -344,6 +344,11 @@
 .btn-solid,
 .mini-btn {
     appearance: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+    flex-shrink: 0;
     background: transparent;
     border: 1px solid var(--ink);
     color: var(--ink);
@@ -392,6 +397,8 @@
     grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
     border-top: 2px solid var(--ink);
     border-bottom: 2px solid var(--ink);
+    border-left: 1px solid var(--ink);
+    border-right: 1px solid var(--ink);
     margin-bottom: 32px;
 }
 
@@ -437,6 +444,8 @@
     padding: 20px 24px;
     border-top: 2px solid var(--ink);
     border-bottom: 2px solid var(--ink);
+    border-left: 1px solid var(--ink);
+    border-right: 1px solid var(--ink);
     font-family: var(--font-display);
     font-size: 1.35rem;
     font-style: italic;
@@ -634,6 +643,19 @@
 
 .preview-form textarea {
     resize: none;
+}
+
+/* pat auth button alignment */
+.preview-form button,
+.pat-auth-row button,
+.auth-row button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+    flex-shrink: 0;
+    width: auto;
+    min-width: fit-content;
 }
 
 .track-builder {
