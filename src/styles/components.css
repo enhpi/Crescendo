@@ -639,11 +639,8 @@
     resize: none;
 }
 
-/* pat auth box: force flex row + zero-basis input so SAVE/UPDATE stays inside border */
-main div:has(> input[type="password"]),
-main div:has(> input[placeholder*="github_pat"]),
-.pat-auth-row,
-.auth-row {
+/* pat auth box: cover all input types (text, password, no type) so SAVE & UPDATE both fit */
+main div:has(> input) {
     display: flex !important;
     align-items: stretch !important;
     gap: 8px !important;
@@ -652,10 +649,7 @@ main div:has(> input[placeholder*="github_pat"]),
     box-sizing: border-box !important;
 }
 
-    main input[type="password"],
-    main input[placeholder*="github_pat"],
-    .pat-auth-row input,
-    .auth-row input {
+    main div:has(> input) > input {
         flex: 1 1 0% !important;
         width: 0 !important;
         min-width: 0 !important;
@@ -663,8 +657,7 @@ main div:has(> input[placeholder*="github_pat"]),
         box-sizing: border-box !important;
     }
 
-    main div:has(> input[type="password"]) > button,
-    main div:has(> input[placeholder*="github_pat"]) > button,
+    main div:has(> input) > button,
     .preview-form button,
     .pat-auth-row button,
     .auth-row button,
