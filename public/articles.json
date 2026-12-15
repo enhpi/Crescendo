@@ -1,101 +1,183 @@
 [
   {
-    "id": "concrete-choirs-2026",
-    "title": "Concrete Choirs: How Modern Post-Punk Found Its Quietest Voice",
-    "date": "2026-12-10",
-    "category": "REVIEW",
-    "artist": "Maren Halvorsen & The Wire Choir",
-    "release": "Stairwell Hymns",
-    "label": "North Harbor Records",
-    "year": "2026",
-    "score": "8.7",
-    "productType": "LP",
-    "readTime": "4 MIN READ",
-    "excerpt": "Instead of turning the amplifiers up to drown out the room, Halvorsen records the silence between chords and lets the concrete walls do the heavy lifting.",
-    "discs": [
+    "id": "take-the-heat-off-me",
+    "category": "ALBUM REVIEW",
+    "date": "DEC 15, 2026",
+    "subject": "Boney M. — Take the Heat off Me (1976)",
+    "score": "8.4",
+    "title": "Euro-Disco's Velvet Blueprint: Reassessing Boney M.'s 'Take the Heat off Me'",
+    "excerpt": "Before the space-age pomp of 'Nightflight to Venus,' Frank Farian assembled a lean, hypnotic fusion of Munich strings, Caribbean bounce, and bass-heavy studio alchemy.",
+    "label": "Hansa / Atlantic",
+    "releaseYear": "1976",
+    "runtime": "36:05",
+    "genre": "Euro-Disco / Reggae-Pop",
+    "quote": "A studio fabrication that accidentally invented a pan-European vernacular, turning four-on-the-floor precision into pure nocturnal warmth.",
+    "body": [
+      "Long before Boney M. became synonymous with theatrical costumes and Soviet-era stadium tours, they existed solely as a studio experiment by West German producer Frank Farian. When 'Take the Heat off Me' arrived in 1976, the group had only just been assembled to lip-sync Farian's low-end baritone and the soaring leads of Liz Mitchell and Marcia Barrett. Yet beneath the manufactured origin story lies one of the sharpest, most economically constructed debut records of the European disco explosion.",
+      "Opening with the iconic bass-and-scat hook of 'Daddy Cool,' the album establishes an immediate contrast between mechanical precision and warm, elastic groove. Farian's production strips away the orchestral clutter common to mid-seventies Philadelphia soul, favoring dry, punchy percussion, crisp handclaps, and sub-heavy basslines that hit with physical clarity. On 'Sunny,' Bobby Hebb's familiar 1966 standard is transformed into an urgent, brass-stung floor-filler, propelled by Liz Mitchell's crystalline delivery and a relentless rhythmic drive.",
+      "Where 'Take the Heat off Me' truly separates itself from disposable novelty disco is on its deeper cuts and Caribbean detours. The nearly seven-minute 'Baby Do You Wanna Bump'—the track that sparked the entire project—stretches into a hypnotic, dub-adjacent trance built on repetition and textural restraint. Even the album's unexpected covers hold together through sheer rhythmic conviction: their reading of Bob Marley's 'No Woman, No Cry' trades roots-reggae grit for sun-drenched island pop without losing its melodic tenderness, while 'Fever' slinks along on a sparse, upright-bass pulse.",
+      "Clocking in at a taut thirty-six minutes across eight tracks, 'Take the Heat off Me' has almost zero wasted motion. Side B's closers, 'Got a Man on My Mind' and 'Lovin' or Leavin',' lean into bittersweet soul-pop territory, proving that the vocal chemistry between Mitchell and Barrett could carry mid-tempo heartbreak just as effortlessly as peak-hour euphoria. Fifty years on, the record endures not as a kitsch artifact, but as a masterclass in cross-cultural pop engineering."
+    ],
+    "tracks": [
       {
-        "name": "Stairwell Hymns",
-        "tracks": [
-          {
-            "title": "Fluorescent Hallway",
-            "length": "4:12"
-          },
-          {
-            "title": "Iron & Wool",
-            "length": "3:48"
-          },
-          {
-            "title": "Saltwater Ledger",
-            "length": "5:05"
-          },
-          {
-            "title": "Last Ferry East",
-            "length": "4:31"
-          }
-        ]
+        "num": "01",
+        "title": "Daddy Cool",
+        "length": "3:29"
+      },
+      {
+        "num": "02",
+        "title": "Take the Heat off Me",
+        "length": "4:47"
+      },
+      {
+        "num": "03",
+        "title": "Sunny",
+        "length": "4:03"
+      },
+      {
+        "num": "04",
+        "title": "Baby Do You Wanna Bump",
+        "length": "6:53"
+      },
+      {
+        "num": "05",
+        "title": "No Woman, No Cry",
+        "length": "4:59"
+      },
+      {
+        "num": "06",
+        "title": "Fever",
+        "length": "4:00"
+      },
+      {
+        "num": "07",
+        "title": "Got a Man on My Mind",
+        "length": "3:25"
+      },
+      {
+        "num": "08",
+        "title": "Lovin' or Leavin'",
+        "length": "4:29"
       }
     ],
-    "body": [
-      "For nearly a decade, the default posture of guitar-driven underground music has been volume as armor. Stairwell Hymns does the opposite. Recorded over four winter nights inside a decommissioned grain silo in Bergen, it treats reverberation not as a studio effect, but as a fifth band member.",
-      "The opening track, 'Fluorescent Hallway,' holds a single detuned bass note for forty seconds before a brushed snare finally breaks the tension. When Halvorsen's vocal arrives, it is bone-dry and close-mic'd, creating an unsettling intimacy against the cavernous decay of the room.",
-      "By the midpoint, the record risks slipping into austerity for its own sake, yet 'Iron & Wool' rescues it with a jagged, two-chord chorus that feels genuinely earned. It is rare to hear a band trust negative space this completely in 2026."
-    ]
-  },
-  {
-    "id": "death-of-the-mid-tempo-single",
-    "title": "In Defense of the Four-Minute Mid-Tempo Single",
-    "date": "2026-11-28",
-    "category": "EDITORIAL",
-    "quote": "A song should be allowed to walk across the room before it starts running.",
-    "readTime": "5 MIN READ",
-    "excerpt": "Streaming incentives pushed pop into frantic two-minute sprints. It is time to remember the craft of a song that takes its time to breathe.",
     "essentialTracks": [
       {
-        "title": "Fleetwood Mac — Dreams",
-        "length": "4:17"
+        "title": "Daddy Cool",
+        "length": "3:29"
       },
       {
-        "title": "Sade — No Ordinary Love",
-        "length": "7:20"
+        "title": "Sunny",
+        "length": "4:03"
       },
       {
-        "title": "Alvvays — Archie, Marry Me",
-        "length": "3:17"
+        "title": "Baby Do You Wanna Bump",
+        "length": "6:53"
       }
     ],
-    "body": [
-      "Open any contemporary chart and you will notice two extremes: hyper-compressed 110-second tracks built to loop before the listener realizes they ended, and sprawling seven-minute ambient pieces engineered as background wallpaper.",
-      "What vanished in the squeeze is the classic four-minute mid-tempo single—the song that neither begs for attention in the first three seconds nor drifts into anonymity. A great mid-tempo groove relies on patience: a second verse that subtly shifts the drum pattern, a bridge that actually changes key, and an outro that fades out like a conversation you are sorry to leave.",
-      "Bringing it back requires listeners to sit through a full album side without reaching for the skip button. The reward is music that ages in years rather than weeks."
+    "personnel": [
+      "Liz Mitchell — Lead & Backing Vocals",
+      "Marcia Barrett — Lead & Backing Vocals",
+      "Frank Farian — Producer, Vocals, Arrangements",
+      "Maizie Williams — Performer",
+      "Bobby Farrell — Performer"
     ]
   },
   {
-    "id": "kenji-takahashi-trio-bio",
-    "title": "Kenji Takahashi Trio: Architecture in Mono",
-    "date": "2026-11-12",
+    "id": "toni-braxton-biography",
     "category": "BIOGRAPHY",
-    "artist": "Kenji Takahashi Trio",
-    "since": "1972",
-    "personnel": "Kenji Takahashi, Haruto Sato, Mei Lin",
-    "readTime": "3 MIN READ",
-    "excerpt": "Formed in a basement kissaten in Shinjuku, the trio turned sparse acoustic rooms into a signature sound.",
+    "date": "DEC 15, 2026",
+    "subject": "Toni Braxton",
+    "score": "9.1",
+    "title": "Velvet Contralto: The Rise, Reinvention, and Enduring Poise of Toni Braxton",
+    "excerpt": "From a strict apostolic upbringing in Severn, Maryland to seven Grammy Awards, Toni Braxton turned smoky low-register vulnerability into the defining R&B sound of the 1990s.",
+    "origin": "Severn, Maryland, USA",
+    "activeYears": "1989–Present",
+    "keyWorks": "Toni Braxton (1993), Secrets (1996), The Heat (2000)",
+    "label": "LaFace / Arista / Island",
+    "quote": "She didn't need stratospheric melisma to command a room; a single breathy descent into her chest register carried the weight of an entire orchestra.",
+    "body": [
+      "Born on October 7, 1967, in Severn, Maryland, Toni Michelle Braxton grew up in a household where secular pop was strictly forbidden and vocal discipline was forged in the church choir. The eldest of six children, she initially studied to become a music teacher at Bowie State University before signing with Arista Records alongside her four younger sisters as The Braxtons in 1989. Though their 1990 debut single 'Good Life' stalled commercially, Braxton's unmistakable, smoky contralto caught the ear of producers L.A. Reid and Kenneth 'Babyface' Edmonds.",
+      "That encounter altered the trajectory of 1990s R&B. After Anita Baker passed on recording 'Love Shoulda Brought You Home' for the 1992 'Boomerang' soundtrack, Braxton stepped in, delivering a performance of startling poise and emotional candor. Her 1993 self-titled debut album on LaFace Records became a cultural juggernaut, selling over ten million copies worldwide on the strength of 'Another Sad Love Song' and 'Breathe Again,' and earning her three Grammy Awards, including Best New Artist.",
+      "With 1996's 'Secrets,' Braxton ascended to global pop superstardom. Guided by Diane Warren's sweeping balladry on 'Un-Break My Heart' and Babyface's sensual mid-tempo craft on 'You're Makin' Me High,' the album moved fifteen million copies and cemented her status as the premier torch singer of her generation. Yet behind the platinum plaques lay turbulent financial disputes, two public bankruptcy filings, and a later diagnosis of lupus—challenges that repeatedly tested her career momentum even as her studio output remained remarkably consistent through 'The Heat' (2000) and 'Libra' (2005).",
+      "Rather than fading into nostalgia, Braxton engineered a late-career renaissance rooted in mature songwriting and executive control. Her 2014 collaborative album with Babyface, 'Love, Marriage & Divorce,' captured a seventh Grammy Award, while subsequent releases like 'Sex & Cigarettes' (2018) and 'Spell My Name' (2020) proved that her husky lower register had only grown richer with time. Over three decades in, Toni Braxton remains the gold standard for understated vocal authority."
+    ],
     "essentialTracks": [
       {
-        "title": "Rain on Shinjuku Glass",
-        "length": "6:14"
+        "title": "Love Shoulda Brought You Home",
+        "length": "4:56"
       },
       {
-        "title": "Paper Lantern",
-        "length": "4:52"
+        "title": "Breathe Again",
+        "length": "4:29"
       },
       {
-        "title": "Last Train to Nakano",
-        "length": "5:38"
+        "title": "Un-Break My Heart",
+        "length": "4:30"
+      },
+      {
+        "title": "You're Makin' Me High",
+        "length": "4:26"
+      },
+      {
+        "title": "He Wasn't Man Enough",
+        "length": "4:21"
       }
     ],
+    "personnel": [
+      "Toni Braxton — Lead Vocals, Songwriter, Executive Producer",
+      "Kenneth 'Babyface' Edmonds — Producer, Songwriter, Collaborator",
+      "L.A. Reid — Executive Producer, Co-Writer",
+      "Diane Warren — Songwriter ('Un-Break My Heart')",
+      "Rodney 'Darkchild' Jerkins — Producer ('The Heat')"
+    ]
+  },
+  {
+    "id": "rnb-in-the-2020s-editorial",
+    "category": "EDITORIAL",
+    "date": "DEC 15, 2026",
+    "subject": "R&B in the 2020s",
+    "score": "8.7",
+    "title": "After the Algorithm: How 2020s R&B Reclaimed Texture, Intimacy, and Imperfection",
+    "excerpt": "Caught between TikTok speed-ups and nostalgic '90s worship, the decade's sharpest R&B voices found freedom in analog warmth, bedroom vulnerability, and genre fluidity.",
+    "era": "2020–2026",
+    "scene": "Global / Alt-R&B & Neo-Soul",
+    "keyFigures": "SZA, Victoria Monét, Cleo Sol, Brent Faiyaz, Dijon",
+    "runtime": "Essay — 5 min read",
+    "quote": "The most radical move in 2020s R&B wasn't chasing the pop crossover—it was letting the tape hiss stay in the mix.",
     "body": [
-      "Mono jazz pressings have a way of locking the drums, bass, and piano into a single vertical column of air. When Kenji Takahashi formed his trio in 1972, the group deliberately abandoned stereo panning in favor of single-microphone room recordings.",
-      "Over five decades of sporadic live dates and small-run archival reissues, the trio built a quiet cult following among engineers and late-night listeners alike."
+      "Entering the 2020s, contemporary R&B faced a curious identity crisis. For nearly a decade prior, the genre had been dominated by moody, reverb-drenched minimalism—a post-Weeknd template of nocturnal synths and detached cool that blurred seamlessly into hip-hop and algorithmic chill playlists. While commercially dominant, that uniformity threatened to sand away the raw vocal dynamics and live-band interplay that historically gave soul music its pulse.",
+      "Instead of retrenching, a new vanguard fractured the genre into compelling, deeply personal directions. On one front, artists like Victoria Monét and Lucky Daye revitalized tactile, horn-and-bass-driven arrangement craft—proving that classic songwriting architecture and crisp choreography could thrive without sounding like museum pieces. Meanwhile, SZA's 'SOS' shattered commercial ceilings by treating R&B not as a rigid sonic box, but as an emotional diary spacious enough to hold acoustic folk, boom-bap, and stadium rock alongside silky slow jams.",
+      "Equally vital has been the quiet revolution happening outside major-label radio machinery. London's Cleo Sol and producer Inflo stripped soul back to warm tape saturation, whispered reassurance, and unhurried grooves, while figures like Dijon, Mk.gee, and Brent Faiyaz embraced jagged, lo-fi distortion and unvarnished vocal takes. In an era saturated with AI-polished pitch correction and fifteen-second viral snippets, deliberate imperfection became a marker of human presence.",
+      "By the mid-2020s, the conversation around whether 'R&B is dead' has quietly evaporated—replaced by a landscape too decentralized for a single gatekeeper to summarize. Whether through Silk Sonic's tongue-in-cheek seventies homage, Tyla's amapiano-inflected global pop, or late-night bedroom soul from independent collectives, 2020s R&B survived the algorithm by remembering a simple truth: intimacy cannot be automated."
+    ],
+    "essentialTracks": [
+      {
+        "title": "SZA — Kill Bill",
+        "length": "2:33"
+      },
+      {
+        "title": "Victoria Monét — On My Mama",
+        "length": "3:06"
+      },
+      {
+        "title": "Cleo Sol — Promises",
+        "length": "3:24"
+      },
+      {
+        "title": "Brent Faiyaz — Dead Man Walking",
+        "length": "4:07"
+      },
+      {
+        "title": "Dijon — Many Times",
+        "length": "2:06"
+      }
+    ],
+    "personnel": [
+      "SZA — Mainstream Genre Expansion",
+      "Victoria Monét & D'Mile — Analog Craft Revival",
+      "Cleo Sol & Inflo (SAULT) — Minimalist UK Soul",
+      "Brent Faiyaz — Independent Alt-R&B",
+      "Dijon & Mk.gee — Lo-Fi Textural Experimentation"
     ]
   }
 ]
