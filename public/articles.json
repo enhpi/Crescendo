@@ -1,37 +1,5 @@
 [
   {
-    "id": "testtt-1797318908504",
-    "title": "testTT",
-    "date": "15-12-2026",
-    "category": "REVIEW",
-    "readTime": "1 MIN READ",
-    "excerpt": "testEx",
-    "body": [
-      "testBody"
-    ],
-    "artist": "testArt",
-    "release": "testRE",
-    "label": "testLabel",
-    "year": "2022",
-    "score": "9.1",
-    "productType": "Single",
-    "discs": [
-      {
-        "name": "testRE",
-        "tracks": [
-          {
-            "title": "testTrack1",
-            "length": "13:13"
-          },
-          {
-            "title": "testTrack2",
-            "length": "12:13"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "id": "concrete-choirs-2026",
     "title": "Concrete Choirs: How Modern Post-Punk Found Its Quietest Voice",
     "date": "2026-12-10",
