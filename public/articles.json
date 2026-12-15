@@ -1,0 +1,133 @@
+[
+  {
+    "id": "testtt-1797318908504",
+    "title": "testTT",
+    "date": "15-12-2026",
+    "category": "REVIEW",
+    "readTime": "1 MIN READ",
+    "excerpt": "testEx",
+    "body": [
+      "testBody"
+    ],
+    "artist": "testArt",
+    "release": "testRE",
+    "label": "testLabel",
+    "year": "2022",
+    "score": "9.1",
+    "productType": "Single",
+    "discs": [
+      {
+        "name": "testRE",
+        "tracks": [
+          {
+            "title": "testTrack1",
+            "length": "13:13"
+          },
+          {
+            "title": "testTrack2",
+            "length": "12:13"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "concrete-choirs-2026",
+    "title": "Concrete Choirs: How Modern Post-Punk Found Its Quietest Voice",
+    "date": "2026-12-10",
+    "category": "REVIEW",
+    "artist": "Maren Halvorsen & The Wire Choir",
+    "release": "Stairwell Hymns",
+    "label": "North Harbor Records",
+    "year": "2026",
+    "score": "8.7",
+    "productType": "LP",
+    "readTime": "4 MIN READ",
+    "excerpt": "Instead of turning the amplifiers up to drown out the room, Halvorsen records the silence between chords and lets the concrete walls do the heavy lifting.",
+    "discs": [
+      {
+        "name": "Stairwell Hymns",
+        "tracks": [
+          {
+            "title": "Fluorescent Hallway",
+            "length": "4:12"
+          },
+          {
+            "title": "Iron & Wool",
+            "length": "3:48"
+          },
+          {
+            "title": "Saltwater Ledger",
+            "length": "5:05"
+          },
+          {
+            "title": "Last Ferry East",
+            "length": "4:31"
+          }
+        ]
+      }
+    ],
+    "body": [
+      "For nearly a decade, the default posture of guitar-driven underground music has been volume as armor. Stairwell Hymns does the opposite. Recorded over four winter nights inside a decommissioned grain silo in Bergen, it treats reverberation not as a studio effect, but as a fifth band member.",
+      "The opening track, 'Fluorescent Hallway,' holds a single detuned bass note for forty seconds before a brushed snare finally breaks the tension. When Halvorsen's vocal arrives, it is bone-dry and close-mic'd, creating an unsettling intimacy against the cavernous decay of the room.",
+      "By the midpoint, the record risks slipping into austerity for its own sake, yet 'Iron & Wool' rescues it with a jagged, two-chord chorus that feels genuinely earned. It is rare to hear a band trust negative space this completely in 2026."
+    ]
+  },
+  {
+    "id": "death-of-the-mid-tempo-single",
+    "title": "In Defense of the Four-Minute Mid-Tempo Single",
+    "date": "2026-11-28",
+    "category": "EDITORIAL",
+    "quote": "A song should be allowed to walk across the room before it starts running.",
+    "readTime": "5 MIN READ",
+    "excerpt": "Streaming incentives pushed pop into frantic two-minute sprints. It is time to remember the craft of a song that takes its time to breathe.",
+    "essentialTracks": [
+      {
+        "title": "Fleetwood Mac — Dreams",
+        "length": "4:17"
+      },
+      {
+        "title": "Sade — No Ordinary Love",
+        "length": "7:20"
+      },
+      {
+        "title": "Alvvays — Archie, Marry Me",
+        "length": "3:17"
+      }
+    ],
+    "body": [
+      "Open any contemporary chart and you will notice two extremes: hyper-compressed 110-second tracks built to loop before the listener realizes they ended, and sprawling seven-minute ambient pieces engineered as background wallpaper.",
+      "What vanished in the squeeze is the classic four-minute mid-tempo single—the song that neither begs for attention in the first three seconds nor drifts into anonymity. A great mid-tempo groove relies on patience: a second verse that subtly shifts the drum pattern, a bridge that actually changes key, and an outro that fades out like a conversation you are sorry to leave.",
+      "Bringing it back requires listeners to sit through a full album side without reaching for the skip button. The reward is music that ages in years rather than weeks."
+    ]
+  },
+  {
+    "id": "kenji-takahashi-trio-bio",
+    "title": "Kenji Takahashi Trio: Architecture in Mono",
+    "date": "2026-11-12",
+    "category": "BIOGRAPHY",
+    "artist": "Kenji Takahashi Trio",
+    "since": "1972",
+    "personnel": "Kenji Takahashi, Haruto Sato, Mei Lin",
+    "readTime": "3 MIN READ",
+    "excerpt": "Formed in a basement kissaten in Shinjuku, the trio turned sparse acoustic rooms into a signature sound.",
+    "essentialTracks": [
+      {
+        "title": "Rain on Shinjuku Glass",
+        "length": "6:14"
+      },
+      {
+        "title": "Paper Lantern",
+        "length": "4:52"
+      },
+      {
+        "title": "Last Train to Nakano",
+        "length": "5:38"
+      }
+    ],
+    "body": [
+      "Mono jazz pressings have a way of locking the drums, bass, and piano into a single vertical column of air. When Kenji Takahashi formed his trio in 1972, the group deliberately abandoned stereo panning in favor of single-microphone room recordings.",
+      "Over five decades of sporadic live dates and small-run archival reissues, the trio built a quiet cult following among engineers and late-night listeners alike."
+    ]
+  }
+]

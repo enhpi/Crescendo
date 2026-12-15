@@ -1,0 +1,277 @@
+/* christmas deco - pine tree footer silhouette */
+.pine-footer-bg {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 52px;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.34;
+  background-color: var(--ink);
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='52' viewBox='0 0 240 52'%3E%3Cg fill='%23000'%3E%3Cpolygon points='18,22 12,34 24,34'/%3E%3Cpolygon points='18,29.5 10.35,42.4 25.65,42.4'/%3E%3Cpolygon points='18,37 9,48 27,48'/%3E%3Crect x='16.5' y='48' width='3' height='4'/%3E%3Cpolygon points='54,10 46.85,26.8 61.15,26.8'/%3E%3Cpolygon points='54,20.5 44.65,38.56 63.35,38.56'/%3E%3Cpolygon points='54,31 43,48 65,48'/%3E%3Crect x='52.5' y='48' width='3' height='4'/%3E%3Cpolygon points='92,26 86.8,36.4 97.2,36.4'/%3E%3Cpolygon points='92,32.5 85.2,43.68 98.8,43.68'/%3E%3Cpolygon points='92,39 84,48 100,48'/%3E%3Crect x='90.5' y='48' width='3' height='4'/%3E%3Cpolygon points='130,14 123.5,29.2 136.5,29.2'/%3E%3Cpolygon points='130,23.5 121.5,39.84 138.5,39.84'/%3E%3Cpolygon points='130,33 120,48 140,48'/%3E%3Crect x='128.5' y='48' width='3' height='4'/%3E%3Cpolygon points='170,6 162.2,24.4 177.8,24.4'/%3E%3Cpolygon points='170,17.5 159.8,37.28 180.2,37.28'/%3E%3Cpolygon points='170,29 158,48 182,48'/%3E%3Crect x='168.5' y='48' width='3' height='4'/%3E%3Cpolygon points='210,20 204.15,32.8 215.85,32.8'/%3E%3Cpolygon points='210,28 202.35,41.76 217.65,41.76'/%3E%3Cpolygon points='210,36 201,48 219,48'/%3E%3Crect x='208.5' y='48' width='3' height='4'/%3E%3C/g%3E%3C/svg%3E");
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='52' viewBox='0 0 240 52'%3E%3Cg fill='%23000'%3E%3Cpolygon points='18,22 12,34 24,34'/%3E%3Cpolygon points='18,29.5 10.35,42.4 25.65,42.4'/%3E%3Cpolygon points='18,37 9,48 27,48'/%3E%3Crect x='16.5' y='48' width='3' height='4'/%3E%3Cpolygon points='54,10 46.85,26.8 61.15,26.8'/%3E%3Cpolygon points='54,20.5 44.65,38.56 63.35,38.56'/%3E%3Cpolygon points='54,31 43,48 65,48'/%3E%3Crect x='52.5' y='48' width='3' height='4'/%3E%3Cpolygon points='92,26 86.8,36.4 97.2,36.4'/%3E%3Cpolygon points='92,32.5 85.2,43.68 98.8,43.68'/%3E%3Cpolygon points='92,39 84,48 100,48'/%3E%3Crect x='90.5' y='48' width='3' height='4'/%3E%3Cpolygon points='130,14 123.5,29.2 136.5,29.2'/%3E%3Cpolygon points='130,23.5 121.5,39.84 138.5,39.84'/%3E%3Cpolygon points='130,33 120,48 140,48'/%3E%3Crect x='128.5' y='48' width='3' height='4'/%3E%3Cpolygon points='170,6 162.2,24.4 177.8,24.4'/%3E%3Cpolygon points='170,17.5 159.8,37.28 180.2,37.28'/%3E%3Cpolygon points='170,29 158,48 182,48'/%3E%3Crect x='168.5' y='48' width='3' height='4'/%3E%3Cpolygon points='210,20 204.15,32.8 215.85,32.8'/%3E%3Cpolygon points='210,28 202.35,41.76 217.65,41.76'/%3E%3Cpolygon points='210,36 201,48 219,48'/%3E%3Crect x='208.5' y='48' width='3' height='4'/%3E%3C/g%3E%3C/svg%3E");
+  -webkit-mask-repeat: repeat-x;
+  mask-repeat: repeat-x;
+  -webkit-mask-position: bottom center;
+  mask-position: bottom center;
+  -webkit-mask-size: 240px 52px;
+  mask-size: 240px 52px;
+}
+
+/* christmas deco - falling snowflakes */
+.snow-layer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 999;
+  overflow: hidden;
+}
+
+.snowflake {
+  position: absolute;
+  top: -32px;
+  color: var(--ink);
+  font-weight: 700;
+  text-shadow: 0 0 1px var(--ink);
+  animation-name: snowfall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes snowfall {
+  0% {
+    transform: translateY(-24px) rotate(0deg);
+  }
+  100% {
+    transform: translateY(105vh) rotate(360deg);
+  }
+}
+
+/* christmas deco - santa sleigh & dropped gifts */
+.sleigh-layer {
+  position: absolute;
+  top: 16px;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.dropped-gift {
+  position: absolute;
+  top: 34px;
+  width: 18px;
+  height: 18px;
+  color: var(--ink);
+  opacity: 0;
+  animation: gift-drop 4.2s ease-in forwards;
+}
+
+@keyframes gift-drop {
+  0% {
+    opacity: 0.72;
+    transform: translateY(0) translateX(0) rotate(0deg);
+  }
+  25% {
+    transform: translateY(80px) translateX(-10px) rotate(-18deg);
+  }
+  55% {
+    transform: translateY(200px) translateX(12px) rotate(14deg);
+  }
+  80% {
+    opacity: 0.5;
+    transform: translateY(310px) translateX(-8px) rotate(-10deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(420px) translateX(6px) rotate(12deg);
+  }
+}
+
+.sleigh-runner {
+  position: relative;
+  width: 168px;
+  opacity: 0.62;
+  color: var(--ink);
+  animation: sleigh-fly 14s linear infinite;
+}
+
+.sleigh-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  overflow: visible;
+}
+
+.sleigh-body {
+  transform-origin: 40px 30px;
+  animation: sleigh-bob 0.9s ease-in-out infinite;
+}
+
+.reindeer-1 {
+  transform-origin: 132px 24px;
+  animation: reindeer-gallop 0.42s ease-in-out infinite;
+}
+
+.reindeer-2 {
+  transform-origin: 188px 24px;
+  animation: reindeer-gallop 0.42s ease-in-out infinite 0.14s;
+}
+
+.rd-head-1 {
+  transform-origin: 144px 21px;
+  animation: rd-head-nod 0.42s ease-in-out infinite;
+}
+
+.rd-head-2 {
+  transform-origin: 200px 21px;
+  animation: rd-head-nod 0.42s ease-in-out infinite 0.14s;
+}
+
+.rd-leg-1b {
+  transform-origin: 117px 27px;
+  animation: rd-leg-kick-back 0.42s ease-in-out infinite;
+}
+
+.rd-leg-1f {
+  transform-origin: 141px 26px;
+  animation: rd-leg-kick-front 0.42s ease-in-out infinite;
+}
+
+.rd-leg-2b {
+  transform-origin: 173px 27px;
+  animation: rd-leg-kick-back 0.42s ease-in-out infinite 0.14s;
+}
+
+.rd-leg-2f {
+  transform-origin: 197px 26px;
+  animation: rd-leg-kick-front 0.42s ease-in-out infinite 0.14s;
+}
+
+.sleigh-trail {
+  position: absolute;
+  font-size: 9px;
+  line-height: 1;
+  color: var(--ink);
+  opacity: 0;
+  animation: trail-sparkle 1.4s ease-out infinite;
+}
+
+.sleigh-trail-1 { left: -12px; top: 24px; animation-delay: 0s; }
+.sleigh-trail-2 { left: -24px; top: 18px; animation-delay: 0.35s; font-size: 13px; }
+.sleigh-trail-3 { left: -34px; top: 28px; animation-delay: 0.7s; font-size: 7px; }
+.sleigh-trail-4 { left: -46px; top: 20px; animation-delay: 1.05s; font-size: 11px; }
+
+@keyframes sleigh-fly {
+  0% {
+    transform: translateX(-220px) translateY(0);
+  }
+  25% {
+    transform: translateX(25vw) translateY(-7px);
+  }
+  50% {
+    transform: translateX(55vw) translateY(4px);
+  }
+  75% {
+    transform: translateX(85vw) translateY(-8px);
+  }
+  100% {
+    transform: translateX(calc(100vw + 80px)) translateY(0);
+  }
+}
+
+@keyframes sleigh-bob {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-2.5px) rotate(-1.5deg);
+  }
+}
+
+@keyframes reindeer-gallop {
+  0%, 100% {
+    transform: translateY(0) rotate(-4deg);
+  }
+  50% {
+    transform: translateY(-4px) rotate(4deg);
+  }
+}
+
+@keyframes rd-head-nod {
+  0%, 100% {
+    transform: rotate(-8deg);
+  }
+  50% {
+    transform: rotate(9deg);
+  }
+}
+
+@keyframes rd-leg-kick-back {
+  0%, 100% {
+    transform: rotate(22deg);
+  }
+  50% {
+    transform: rotate(-28deg);
+  }
+}
+
+@keyframes rd-leg-kick-front {
+  0%, 100% {
+    transform: rotate(-26deg);
+  }
+  50% {
+    transform: rotate(24deg);
+  }
+}
+
+@keyframes trail-sparkle {
+  0% {
+    opacity: 0;
+    transform: translateX(6px) scale(0.6);
+  }
+  30% {
+    opacity: 0.85;
+    transform: translateX(-2px) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(-14px) scale(0.4);
+  }
+}
+
+/* christmas deco - twinkling header stars */
+.header-stars-layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 220px;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.header-star {
+  position: absolute;
+  color: var(--ink);
+  opacity: 0.4;
+  line-height: 1;
+  animation-name: star-twinkle;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+@keyframes star-twinkle {
+  0%, 100% {
+    opacity: 0.25;
+    transform: scale(0.9);
+  }
+  50% {
+    opacity: 0.5;
+    transform: scale(1.15);
+  }
+}
