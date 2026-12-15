@@ -271,7 +271,7 @@
 }
 
     .post-card:last-child {
-        border-bottom: 2px solid var(--rule);
+        border-bottom: 1px solid var(--rule);
     }
 
 .post-meta {
@@ -821,7 +821,7 @@ main div:has(> input) {
 .related-section {
     margin-top: 40px;
     padding-top: 24px;
-    border-top: 2px solid var(--rule);
+    border-top: 1px solid var(--rule);
 }
 
 .related-heading {
@@ -834,13 +834,15 @@ main div:has(> input) {
 
 .related-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
     gap: 12px;
+    width: 100%;
+    max-width: 100%;
 }
 
 .related-card {
     appearance: none;
-    text-align: left;
+    text-align: center;
     background: var(--surface);
     border: 1px solid var(--ink);
     color: var(--ink);
@@ -848,7 +850,13 @@ main div:has(> input) {
     cursor: pointer;
     display: flex;
     flex-direction: column;
+    align-items: center;
+    justify-content: center;
     gap: 6px;
+    min-width: 0;
+    max-width: 100%;
+    overflow: hidden;
+    box-sizing: border-box;
     transition: background-color 0.15s ease, color 0.15s ease;
 }
 
@@ -866,6 +874,10 @@ main div:has(> input) {
     font-size: 10px;
     letter-spacing: 0.06em;
     color: var(--muted);
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
 }
 
 .related-title {
@@ -873,6 +885,11 @@ main div:has(> input) {
     font-size: 1rem;
     font-weight: 700;
     line-height: 1.25;
+    width: 100%;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
 }
 
 .related-score {
@@ -880,6 +897,12 @@ main div:has(> input) {
     font-size: 11px;
     font-weight: 700;
     margin-top: auto;
+}
+
+@media (max-width: 600px) {
+    .related-grid {
+        grid-template-columns: 1fr;
+    }
 }
 
 .form-actions {
