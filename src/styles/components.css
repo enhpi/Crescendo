@@ -474,19 +474,25 @@
 }
 
 .dropdown-trigger {
-    width: 100%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+    width: 100% !important;
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    gap: 16px;
     background: transparent;
     border: none;
     color: var(--ink);
     cursor: pointer;
-    padding: 14px 18px;
+    padding: 14px 18px !important;
     font-family: var(--font-mono);
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 0.06em;
+}
+
+.dropdown-total {
+    margin-left: auto;
+    font-variant-numeric: tabular-nums;
 }
 
 .dropdown-total {
