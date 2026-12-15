@@ -639,7 +639,17 @@
     resize: none;
 }
 
-/* pat auth button alignment (overrides inline/fixed width so UPDATE fits cleanly) */
+/* pat auth input & button fit inside outer container */
+main input[type="password"],
+main input[placeholder*="github_pat"],
+.pat-auth-row input,
+.auth-row input {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+    width: auto !important;
+    max-width: 100% !important;
+}
+
 .preview-form button,
 .pat-auth-row button,
 .auth-row button,
