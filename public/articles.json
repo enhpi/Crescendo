@@ -60,23 +60,20 @@
   },
   {
     "id": "toni-braxton-biography",
-    "category": "BIOGRAPHY",
-    "date": "DEC 15, 2026",
-    "subject": "Toni Braxton",
-    "score": "9.1",
     "title": "Velvet Contralto: The Rise, Reinvention, and Enduring Poise of Toni Braxton",
+    "date": "DEC 15, 2026",
+    "category": "BIOGRAPHY",
+    "readTime": "2 MIN READ",
     "excerpt": "From a strict apostolic upbringing in Severn, Maryland to seven Grammy Awards, Toni Braxton turned smoky low-register vulnerability into the defining R&B sound of the 1990s.",
-    "origin": "Severn, Maryland, USA",
-    "activeYears": "1989–Present",
-    "keyWorks": "Toni Braxton (1993), Secrets (1996), The Heat (2000)",
-    "label": "LaFace / Arista / Island",
-    "quote": "She didn't need stratospheric melisma to command a room; a single breathy descent into her chest register carried the weight of an entire orchestra.",
     "body": [
       "Born on October 7, 1967, in Severn, Maryland, Toni Michelle Braxton grew up in a household where secular pop was strictly forbidden and vocal discipline was forged in the church choir. The eldest of six children, she initially studied to become a music teacher at Bowie State University before signing with Arista Records alongside her four younger sisters as The Braxtons in 1989. Though their 1990 debut single 'Good Life' stalled commercially, Braxton's unmistakable, smoky contralto caught the ear of producers L.A. Reid and Kenneth 'Babyface' Edmonds.",
       "That encounter altered the trajectory of 1990s R&B. After Anita Baker passed on recording 'Love Shoulda Brought You Home' for the 1992 'Boomerang' soundtrack, Braxton stepped in, delivering a performance of startling poise and emotional candor. Her 1993 self-titled debut album on LaFace Records became a cultural juggernaut, selling over ten million copies worldwide on the strength of 'Another Sad Love Song' and 'Breathe Again,' and earning her three Grammy Awards, including Best New Artist.",
       "With 1996's 'Secrets,' Braxton ascended to global pop superstardom. Guided by Diane Warren's sweeping balladry on 'Un-Break My Heart' and Babyface's sensual mid-tempo craft on 'You're Makin' Me High,' the album moved fifteen million copies and cemented her status as the premier torch singer of her generation. Yet behind the platinum plaques lay turbulent financial disputes, two public bankruptcy filings, and a later diagnosis of lupus—challenges that repeatedly tested her career momentum even as her studio output remained remarkably consistent through 'The Heat' (2000) and 'Libra' (2005).",
       "Rather than fading into nostalgia, Braxton engineered a late-career renaissance rooted in mature songwriting and executive control. Her 2014 collaborative album with Babyface, 'Love, Marriage & Divorce,' captured a seventh Grammy Award, while subsequent releases like 'Sex & Cigarettes' (2018) and 'Spell My Name' (2020) proved that her husky lower register had only grown richer with time. Over three decades in, Toni Braxton remains the gold standard for understated vocal authority."
     ],
+    "artist": "Toni Braxton",
+    "since": "1989",
+    "personnel": "Toni Michele Braxton",
     "essentialTracks": [
       {
         "title": "Love Shoulda Brought You Home",
@@ -98,13 +95,6 @@
         "title": "He Wasn't Man Enough",
         "length": "4:21"
       }
-    ],
-    "personnel": [
-      "Toni Braxton — Lead Vocals, Songwriter, Executive Producer",
-      "Kenneth 'Babyface' Edmonds — Producer, Songwriter, Collaborator",
-      "L.A. Reid — Executive Producer, Co-Writer",
-      "Diane Warren — Songwriter ('Un-Break My Heart')",
-      "Rodney 'Darkchild' Jerkins — Producer ('The Heat')"
     ]
   },
   {
