@@ -99,23 +99,18 @@
   },
   {
     "id": "rnb-in-the-2020s-editorial",
-    "category": "EDITORIAL",
-    "date": "DEC 15, 2026",
-    "subject": "R&B in the 2020s",
-    "score": "8.7",
     "title": "After the Algorithm: How 2020s R&B Reclaimed Texture, Intimacy, and Imperfection",
+    "date": "DEC 15, 2026",
+    "category": "EDITORIAL",
+    "readTime": "2 MIN READ",
     "excerpt": "Caught between TikTok speed-ups and nostalgic '90s worship, the decade's sharpest R&B voices found freedom in analog warmth, bedroom vulnerability, and genre fluidity.",
-    "era": "2020–2026",
-    "scene": "Global / Alt-R&B & Neo-Soul",
-    "keyFigures": "SZA, Victoria Monét, Cleo Sol, Brent Faiyaz, Dijon",
-    "runtime": "Essay — 5 min read",
-    "quote": "The most radical move in 2020s R&B wasn't chasing the pop crossover—it was letting the tape hiss stay in the mix.",
     "body": [
       "Entering the 2020s, contemporary R&B faced a curious identity crisis. For nearly a decade prior, the genre had been dominated by moody, reverb-drenched minimalism—a post-Weeknd template of nocturnal synths and detached cool that blurred seamlessly into hip-hop and algorithmic chill playlists. While commercially dominant, that uniformity threatened to sand away the raw vocal dynamics and live-band interplay that historically gave soul music its pulse.",
       "Instead of retrenching, a new vanguard fractured the genre into compelling, deeply personal directions. On one front, artists like Victoria Monét and Lucky Daye revitalized tactile, horn-and-bass-driven arrangement craft—proving that classic songwriting architecture and crisp choreography could thrive without sounding like museum pieces. Meanwhile, SZA's 'SOS' shattered commercial ceilings by treating R&B not as a rigid sonic box, but as an emotional diary spacious enough to hold acoustic folk, boom-bap, and stadium rock alongside silky slow jams.",
       "Equally vital has been the quiet revolution happening outside major-label radio machinery. London's Cleo Sol and producer Inflo stripped soul back to warm tape saturation, whispered reassurance, and unhurried grooves, while figures like Dijon, Mk.gee, and Brent Faiyaz embraced jagged, lo-fi distortion and unvarnished vocal takes. In an era saturated with AI-polished pitch correction and fifteen-second viral snippets, deliberate imperfection became a marker of human presence.",
       "By the mid-2020s, the conversation around whether 'R&B is dead' has quietly evaporated—replaced by a landscape too decentralized for a single gatekeeper to summarize. Whether through Silk Sonic's tongue-in-cheek seventies homage, Tyla's amapiano-inflected global pop, or late-night bedroom soul from independent collectives, 2020s R&B survived the algorithm by remembering a simple truth: intimacy cannot be automated."
     ],
+    "quote": "The most radical move in 2020s R&B wasn't chasing the pop crossover—it was letting the tape hiss stay in the mix.",
     "essentialTracks": [
       {
         "title": "SZA — Kill Bill",
@@ -137,13 +132,6 @@
         "title": "Dijon — Many Times",
         "length": "2:06"
       }
-    ],
-    "personnel": [
-      "SZA — Mainstream Genre Expansion",
-      "Victoria Monét & D'Mile — Analog Craft Revival",
-      "Cleo Sol & Inflo (SAULT) — Minimalist UK Soul",
-      "Brent Faiyaz — Independent Alt-R&B",
-      "Dijon & Mk.gee — Lo-Fi Textural Experimentation"
     ]
   }
 ]
