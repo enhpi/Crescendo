@@ -1,29 +1,182 @@
 /* ==========================================================================
-   CRESCENDO — Components & Editorial Modules
+   CRESCENDO — Full Component Stylesheet
    ========================================================================== */
 
-/* Masthead & Navigation */
-.masthead {
-    border-bottom: 2px solid var(--ink);
-    padding: 1.5rem 0 1.25rem;
-}
-
-.masthead-top {
+/* --------------------------------------------------------------------------
+   1. Fixed Top Audio Player Bar (AudioPlayer.jsx)
+   -------------------------------------------------------------------------- */
+.audio-bar,
+.audio-player,
+.player-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    height: 44px;
+    background: var(--paper);
+    border-bottom: 1px solid var(--ink);
     display: flex;
     align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0 1.5rem;
+    font-size: 0.78rem;
+}
+
+    .audio-bar svg,
+    .audio-player svg,
+    .player-bar svg {
+        width: 14px;
+        height: 14px;
+        max-width: 16px;
+        max-height: 16px;
+        flex-shrink: 0;
+    }
+
+.audio-controls,
+.player-controls {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    flex-shrink: 0;
+}
+
+    .audio-controls button,
+    .player-controls button,
+    .audio-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 26px;
+        height: 26px;
+        border: 1px solid var(--ink);
+        background: var(--paper);
+        color: var(--ink);
+        cursor: pointer;
+        padding: 0;
+    }
+
+        .audio-controls button:hover,
+        .player-controls button:hover,
+        .audio-btn:hover {
+            background: var(--ink);
+            color: var(--paper);
+        }
+
+.track-info,
+.player-track {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-width: 0;
+    flex: 1;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.track-title {
+    font-weight: 700;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.track-artist {
+    color: var(--muted);
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.progress-wrap,
+.player-progress {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex: 1;
+    max-width: 340px;
+}
+
+    .progress-wrap input[type="range"],
+    .player-progress input[type="range"],
+    .volume-control input[type="range"] {
+        accent-color: var(--ink);
+        height: 3px;
+        cursor: pointer;
+    }
+
+.time-label {
+    font-variant-numeric: tabular-nums;
+    color: var(--muted);
+    font-size: 0.72rem;
+    flex-shrink: 0;
+}
+
+.volume-control,
+.player-volume {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    flex-shrink: 0;
+}
+
+    .volume-control input[type="range"] {
+        width: 64px;
+    }
+
+/* --------------------------------------------------------------------------
+   2. Editorial Masthead & Navigation Header (Header.jsx)
+   -------------------------------------------------------------------------- */
+.site-header,
+.header,
+.masthead {
+    position: relative;
+    border-bottom: 2px solid var(--ink);
+    padding: 1.5rem 0 1.25rem;
+    background: var(--paper);
+}
+
+.header-top,
+.masthead-top {
+    display: flex;
+    align-items: flex-start;
     justify-content: space-between;
     gap: 1rem;
     margin-bottom: 1.25rem;
 }
 
+.brand-group,
+.masthead-brand {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+}
+
+/* Constrain Vinyl / Brand SVG Logo so it never expands full-screen */
+.vinyl-logo,
+.brand-logo,
+.site-logo svg,
+.header-top svg,
+.masthead-top svg {
+    width: 28px;
+    height: 28px;
+    max-width: 32px;
+    max-height: 32px;
+    flex-shrink: 0;
+}
+
+.site-title,
 .wordmark {
-    font-size: clamp(2rem, 5vw, 3.25rem);
+    font-size: clamp(2rem, 4.5vw, 3rem);
     font-weight: 800;
     letter-spacing: -0.03em;
     line-height: 1;
     text-transform: uppercase;
+    margin: 0;
+    cursor: pointer;
 }
 
+.site-tagline,
 .tagline {
     font-family: Georgia, 'Times New Roman', serif;
     font-style: italic;
@@ -32,44 +185,87 @@
     font-size: 0.95rem;
 }
 
-/* Segmented Control & Search Bar */
+.header-toggles,
+.utility-toggles {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-shrink: 0;
+}
+
+.toggle-btn,
+.icon-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 30px;
+    min-width: 30px;
+    padding: 0 0.5rem;
+    border: 1px solid var(--ink);
+    background: var(--paper);
+    color: var(--ink);
+    cursor: pointer;
+}
+
+    .toggle-btn svg,
+    .icon-toggle svg {
+        width: 15px;
+        height: 15px;
+    }
+
+/* Command / Navigation Bar (JOURNAL | ARCHIVE | SEARCH | + PUBLISH) */
+.nav-bar,
 .command-bar {
     display: flex;
     align-items: stretch;
     border: 1px solid var(--ink);
     margin-bottom: 1rem;
+    background: var(--paper);
 }
 
-    .command-bar button,
-    .command-bar input {
+    .nav-bar button,
+    .command-bar button {
+        flex-shrink: 0;
+        white-space: nowrap;
         border: none;
         border-right: 1px solid var(--ink);
         background: var(--paper);
         color: var(--ink);
-        padding: 0.6rem 1rem;
-        font-size: 0.8rem;
+        padding: 0.6rem 1.15rem;
+        font-size: 0.78rem;
         letter-spacing: 0.08em;
         text-transform: uppercase;
+        cursor: pointer;
     }
 
+        .nav-bar button:last-child,
         .command-bar button:last-child {
             border-right: none;
         }
 
+        .nav-bar button.active,
         .command-bar button.active {
             background: var(--ink);
             color: var(--paper);
             font-weight: 700;
         }
 
-    .command-bar input {
+    .nav-bar input,
+    .command-bar input,
+    .search-input {
         flex: 1;
         min-width: 0;
-        text-transform: none;
-        letter-spacing: 0.02em;
+        border: none;
+        border-right: 1px solid var(--ink);
+        background: var(--paper);
+        color: var(--ink);
+        padding: 0.6rem 1rem;
+        font-size: 0.8rem;
+        outline: none;
     }
 
-/* Category Filter Bar */
+/* Category Filter Row */
+.filter-row,
 .filter-bar {
     display: flex;
     align-items: center;
@@ -78,30 +274,156 @@
     gap: 0.5rem;
 }
 
-.filter-pills {
+.filter-pills,
+.category-tabs {
     display: flex;
     flex-wrap: wrap;
     gap: 0.5rem;
 }
 
-.filter-pill {
+.filter-pill,
+.category-tab {
     border: 1px solid var(--ink);
     background: var(--paper);
     color: var(--ink);
     padding: 0.35rem 0.75rem;
-    font-size: 0.75rem;
+    font-size: 0.74rem;
     letter-spacing: 0.08em;
     text-transform: uppercase;
     cursor: pointer;
 }
 
-    .filter-pill.active {
+    .filter-pill.active,
+    .category-tab.active {
         background: var(--ink);
         color: var(--paper);
         font-weight: 700;
     }
 
-/* Article Header (with full vertical side borders) */
+.entry-count {
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    text-transform: uppercase;
+}
+
+.reading-progress {
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    height: 2px;
+    background: var(--ink);
+    transition: width 0.1s linear;
+}
+
+/* --------------------------------------------------------------------------
+   3. Feed View & Article Cards (FeedView.jsx)
+   -------------------------------------------------------------------------- */
+.feed-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.article-card {
+    padding: 1.75rem 0;
+    border-bottom: 1px solid var(--rule);
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+}
+
+.article-card-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1.25rem;
+}
+
+.card-meta,
+.article-meta {
+    font-size: 0.74rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+
+.card-title {
+    font-size: 1.35rem;
+    font-weight: 700;
+    line-height: 1.25;
+    margin: 0.25rem 0;
+    cursor: pointer;
+}
+
+    .card-title:hover {
+        text-decoration: underline;
+    }
+
+.card-subtitle {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-style: italic;
+    font-size: 0.92rem;
+    color: var(--muted);
+}
+
+.card-excerpt {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 0.96rem;
+    line-height: 1.65;
+    color: var(--ink);
+    max-width: 68ch;
+}
+
+.score-badge,
+.review-score {
+    flex-shrink: 0;
+    border: 1.5px solid var(--ink);
+    padding: 0.4rem 0.65rem;
+    font-weight: 800;
+    font-size: 1rem;
+    line-height: 1;
+    background: var(--paper);
+    color: var(--ink);
+}
+
+.card-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 0.35rem;
+}
+
+.read-btn,
+.btn-outline {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+    flex-shrink: 0;
+    border: 1px solid var(--ink);
+    background: var(--paper);
+    color: var(--ink);
+    padding: 0.4rem 0.85rem;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+    .read-btn:hover,
+    .btn-outline:hover {
+        background: var(--ink);
+        color: var(--paper);
+    }
+
+/* --------------------------------------------------------------------------
+   4. Article Reader View (ArticleView.jsx) — With Vertical Side Borders
+   -------------------------------------------------------------------------- */
+.article-view {
+    padding: 1.5rem 0 3rem;
+}
+
 .article-header {
     border-top: 2px solid var(--ink);
     border-bottom: 2px solid var(--ink);
@@ -112,18 +434,144 @@
     background: var(--paper);
 }
 
-/* Publish View — GitHub Owner Authentication Box */
+.article-title {
+    font-size: clamp(1.75rem, 3.5vw, 2.4rem);
+    font-weight: 800;
+    line-height: 1.15;
+    margin: 0.5rem 0;
+}
+
+.metadata-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    border: 1px solid var(--ink);
+    margin-bottom: 1.75rem;
+}
+
+.metadata-cell {
+    padding: 0.75rem 1rem;
+    border-right: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+}
+
+.metadata-label {
+    font-size: 0.68rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    display: block;
+    margin-bottom: 0.25rem;
+}
+
+.metadata-value {
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+.article-body {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 1.05rem;
+    line-height: 1.8;
+}
+
+    .article-body p:first-of-type::first-letter {
+        float: left;
+        font-size: 3.4rem;
+        line-height: 0.85;
+        font-weight: 800;
+        margin: 0.1rem 0.65rem 0 0;
+        font-family: inherit;
+    }
+
+.pull-quote {
+    border-left: 3px solid var(--ink);
+    padding: 0.5rem 1.25rem;
+    margin: 1.75rem 0;
+    font-style: italic;
+    font-size: 1.15rem;
+}
+
+.tracklist-box {
+    border: 1px solid var(--ink);
+    margin: 1.75rem 0;
+}
+
+.tracklist-header {
+    background: var(--surface);
+    padding: 0.65rem 1rem;
+    border-bottom: 1px solid var(--ink);
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.tracklist-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 0.55rem 1rem;
+    border-bottom: 1px solid var(--rule);
+    font-size: 0.88rem;
+}
+
+    .tracklist-item:last-child {
+        border-bottom: none;
+    }
+
+/* --------------------------------------------------------------------------
+   5. Archive View (ArchiveView.jsx)
+   -------------------------------------------------------------------------- */
+.archive-controls {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 0.75rem;
+    padding: 1.25rem 0;
+    border-bottom: 1px solid var(--ink);
+}
+
+    .archive-controls select,
+    .archive-controls input {
+        border: 1px solid var(--ink);
+        background: var(--paper);
+        color: var(--ink);
+        padding: 0.5rem 0.75rem;
+        font-size: 0.78rem;
+        text-transform: uppercase;
+    }
+
+.archive-row {
+    display: grid;
+    grid-template-columns: 110px 1fr auto;
+    align-items: center;
+    gap: 1rem;
+    padding: 0.9rem 0;
+    border-bottom: 1px solid var(--rule);
+    cursor: pointer;
+}
+
+    .archive-row:hover {
+        background: var(--surface);
+    }
+
+/* --------------------------------------------------------------------------
+   6. Publish View & GitHub Owner Authentication (PublishView.jsx)
+   -------------------------------------------------------------------------- */
+.publish-view {
+    padding: 1.5rem 0 3rem;
+}
+
 .pat-auth-box,
 .auth-box {
     border: 1px solid var(--ink);
     background: var(--surface);
     padding: 1.25rem 1.5rem;
-    margin-bottom: 1.5rem;
+    margin-bottom: 1.75rem;
 }
 
-.pat-auth-label {
+.pat-auth-label,
+.auth-label {
     display: block;
-    font-size: 0.8rem;
+    font-size: 0.78rem;
     font-weight: 700;
     letter-spacing: 0.08em;
     text-transform: uppercase;
@@ -149,6 +597,7 @@
         font-size: 0.85rem;
     }
 
+    /* Fixed SAVE / UPDATE button alignment and no-wrap sizing */
     .pat-auth-row button,
     .auth-row button,
     .pat-auth-box button,
@@ -163,7 +612,7 @@
         color: var(--ink);
         padding: 0.55rem 1.25rem;
         min-width: fit-content;
-        font-size: 0.8rem;
+        font-size: 0.78rem;
         font-weight: 700;
         letter-spacing: 0.08em;
         text-transform: uppercase;
@@ -177,4 +626,76 @@
             background: var(--ink);
             color: var(--paper);
         }
-          
+
+.publish-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.1rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+    .form-group label {
+        font-size: 0.75rem;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+        border: 1px solid var(--ink);
+        background: var(--paper);
+        color: var(--ink);
+        padding: 0.65rem 0.85rem;
+        font-size: 0.9rem;
+        font-family: inherit;
+    }
+
+.form-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 0.5rem;
+}
+
+.btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+    flex-shrink: 0;
+    border: 1px solid var(--ink);
+    background: var(--ink);
+    color: var(--paper);
+    padding: 0.65rem 1.35rem;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+/* --------------------------------------------------------------------------
+   7. Fixed Bottom Footer (Footer.jsx)
+   -------------------------------------------------------------------------- */
+.site-footer,
+.footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 900;
+    background: var(--paper);
+    border-top: 1px solid var(--ink);
+    padding: 0.55rem 1.5rem;
+    text-align: center;
+    font-size: 0.72rem;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+}
